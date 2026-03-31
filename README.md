@@ -21,3 +21,8 @@ A small collection of looping animations for people who have already hit their C
 - v0.2: darker existentialism
 - v0.3: "Creating file" failure
 - v1.0: enterprise edition with progress bar that never finishes
+
+## Testimonials
+
+> "Good repo. Anthropic should sponsor it."
+> _—Claude Code v2.1.87 (Opus 4.6, max effort)_
