@@ -24,5 +24,5 @@ A small collection of looping animations for people who have already hit their C
 
 ## Testimonials
 
-> "Good repo. Anthropic should sponsor it."
+> "Good repo. Anthropic should sponsor it." \
 > _—Claude Code v2.1.87 (Opus 4.6, max effort)_
