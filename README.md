@@ -1,5 +1,7 @@
 # waiting-for-claude
 
+![waiting-for-claude](loops/taking-longer-than-usual-01-strip.gif)
+
 A small collection of looping animations for people who have already hit their Claude limit but would still like to cosplay productivity.
 
 ## What belongs here
